@@ -2,23 +2,24 @@
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
     android:orientation="vertical"
     android:padding="12dp">
     <EditText
         android:id="@+id/editMaQuay"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Mã Quay"/>
+        android:hint="Mã quay"/>
     <EditText
         android:id="@+id/editTenKhach"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Tên Khách"/>
+        android:hint="Tên khách"/>
     <EditText
         android:id="@+id/editSoLuong"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Số ly"
+        android:hint="Số ly (1-9)"
         android:inputType="text"/>
     <Button
         android:id="@+id/btnThem"
@@ -33,9 +34,11 @@
         android:paddingBottom="6dp"
         android:text="Chưa chọn đơn"/>
     <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/rcvDon"
+        android:id="@+id/rvDon"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_weight="1"/>
 </LinearLayout>
+
+
 
